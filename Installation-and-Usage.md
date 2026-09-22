@@ -4,6 +4,7 @@
 > The user interface of the HK Rollband Editor is currently available in German only.  
 > Die Benutzeroberfläche des HK Rollband Editors ist derzeit ausschließlich auf Deutsch verfügbar.
 
+Jump to / Springe zu: [Englisch](#-english) | [Deutsch](#-deutsch)
 ---
 
 # 🇬🇧 English
