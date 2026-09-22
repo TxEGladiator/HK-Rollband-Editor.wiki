@@ -57,7 +57,7 @@ Die zusätzlichen Linien sind teilweise ehemalige, geplante oder fiktive Linien 
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="docs/img/menu.png" alt="HK Rollband Editor" width="800">
-  <img src="docs/img/daisy.png" alt="DAISY Display" width="800">
-  <img src="docs/img/hk.png" alt="HK ZZA" width="800">
+  <img src="https://github.com/TxEGladiator/HK-Rollband-Editor/blob/main/docs/img/menu.png?raw=true" alt="HK Rollband Editor" width="800">
+  <img src="https://github.com/TxEGladiator/HK-Rollband-Editor/blob/main/docs/img/daisy.png?raw=true" alt="DAISY Display" width="800">
+  <img src="https://github.com/TxEGladiator/HK-Rollband-Editor/blob/main/docs/img/hk.png?raw=true" alt="HK ZZA" width="800">
 </p>
