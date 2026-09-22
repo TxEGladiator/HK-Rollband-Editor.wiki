@@ -25,7 +25,7 @@ Jump to / Springe zu: [Englisch](#-english) | [Deutsch](#-deutsch)
 
 ## Installation
 
-1. Download the latest `.pak` file from the [Releases](../../releases) page.
+1. Download the latest `.pak` file from the [Releases](https://github.com/TxEGladiator/HK-Rollband-Editor/releases) page.
 2. Close SubwaySim 2 if it is currently running.
 3. Open the following directory:
 
@@ -229,7 +229,7 @@ SubwaySim 2 refreshes some displays automatically. The mod should reapply the cu
 
 ## Installation
 
-1. Lade die aktuelle `.pak`-Datei unter [Releases](../../releases) herunter.
+1. Lade die aktuelle `.pak`-Datei unter [Releases](https://github.com/TxEGladiator/HK-Rollband-Editor/releases) herunter.
 2. Schließe SubwaySim 2, falls das Spiel gerade geöffnet ist.
 3. Öffne folgendes Verzeichnis:
 
