@@ -148,7 +148,7 @@ Some displays are refreshed regularly by the game. The mod may therefore reapply
 ```
 
 3. Remove the old `HK_Rollband_Mod_v1.pak` file.
-4. Download the latest version from the [Releases](../../releases) page.
+4. Download the latest version from the [Releases](https://github.com/TxEGladiator/HK-Rollband-Editor/releases) page.
 5. Copy the new `.pak` file into the `Mods` folder.
 6. Start SubwaySim 2.
 
@@ -334,7 +334,7 @@ Einige Anzeigen werden vom Spiel regelmäßig aktualisiert. Die Mod kann die aus
 ```
 
 3. Lösche die alte Datei `HK_Rollband_Mod_v1.pak`.
-4. Lade die aktuelle Version unter [Releases](../../releases) herunter.
+4. Lade die aktuelle Version unter [Releases](https://github.com/TxEGladiator/HK-Rollband-Editor/releases) herunter.
 5. Kopiere die neue `.pak`-Datei in den Ordner `Mods`.
 6. Starte SubwaySim 2.
 
